@@ -8,6 +8,7 @@ The present package enables the user to find an adequate effect size estimate fo
 
 In order to use the package, execute the following commands in R-Studio:
 
-    library(devtools) install_github("effectsizR")
+>library(devtools) 
+>install_github("ChristineSi/effectsizR/effectsizR")
 
 To run the wizard, type run_wizard() into your R-Studio console and press Enter.
